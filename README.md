@@ -69,3 +69,4 @@ The console assembles wait-state analysis from SQL Server's wait statistics and 
 Quest Spotlight For SQL Server 14 is a Quest Software product. Quest and Spotlight are trademarks of Quest Software Inc. SQL Server is a trademark of Microsoft Corporation. All other names are the property of their respective owners.
 
 <!-- m:bd7354625a -->
+
